@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><link data-vt-font="1" href="https://fonts.googleapis.com" rel="preconnect"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>The Capacity Audit | The Final Say</title>
+<script>
+(function () {
+  var email = '';
+  try { email = (new URLSearchParams(window.location.search).get('email') || '').trim(); } catch (e) { email = ''; }
+  if (!email || email.indexOf('@') < 1) { window.location.replace('/'); }
+})();
+</script>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/><noscript data-vt-font="1"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;display=swap" rel="stylesheet"/></noscript>
+<link href="/css/results.css" rel="stylesheet"/>
+<style>.quiz-wrap{max-width:760px;margin:0 auto;padding:8px 16px 32px}</style>
+<meta content="VGhlIENhcGFjaXR5IEF1ZGl0IHwgVGhlIEZpbmFsIFNheQ==" data-vt-baked-hash="41d1267cd12092b6" data-vt-seo="1" name="vt-own-title"/><link data-vt-seo="1" href="https://the-final-say-audit-results-12062259-26707102.b-cdn.net/start" rel="canonical"/><meta content="noindex,nofollow" data-vt-seo="1" name="robots"/><meta content="The Capacity Audit | The Final Say" data-vt-seo="1" property="og:title"/><meta content="article" data-vt-seo="1" property="og:type"/><meta content="https://the-final-say-audit-results-12062259-26707102.b-cdn.net/start" data-vt-seo="1" property="og:url"/><meta content="The Final Say – Audit results" data-vt-seo="1" property="og:site_name"/><meta content="en_US" data-vt-seo="1" property="og:locale"/><meta content="summary" data-vt-seo="1" name="twitter:card"/><meta content="The Capacity Audit | The Final Say" data-vt-seo="1" name="twitter:title"/><!--vt:code:funnel:site:head--><script async="" data-stid="157bd1fc-1975-455f-8ad2-b45bd5a57f2e" data-vt-funnel-code="site" src="https://app.votel.ai/embeds/visitor-id.js"></script><!--/vt:code:funnel:site:head--></head>
+<body>
+<header class="masthead"><span class="wordmark">The Final Say</span></header>
+<main class="quiz-wrap">
+<div class="vt-embed vt-form-embed" data-vt-embed="form" data-vt-form-id="CXrf"><script data-api-url="https://app.votel.ai" data-form-id="CXrf" src="https://cdn.votel.ai/form-embed/v1.js?v=9"></script></div>
+</main>
+<footer class="foot">
+<p class="crisis"><em>If you're in crisis or need urgent support, this isn't the right first step. <a href="https://findahelpline.com">findahelpline.com</a> connects you with a free, confidential helpline in your country.</em></p>
+</footer>
+</body>
+</html>
