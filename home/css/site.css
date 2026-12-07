@@ -122,6 +122,18 @@ h2 {
   color: var(--tfs-ink-soft);
 }
 .crisis { font-family: var(--sans); }
+/* Lead magnet opt-in (/unravelling) and thank-you (/unravelling-thanks). */
+a.wordmark { text-decoration: none; }
+a.wordmark:hover { color: var(--tfs-petrol); }
+.optin-page h1 { margin-top: 8px; }
+.practice-list { list-style: none; padding: 0; margin: 8px 0 8px; }
+.practice-list li { padding: 12px 0 12px 20px; border-left: 2px solid var(--tfs-clay); margin-bottom: 10px; }
+.practice-list strong { font-weight: 500; color: var(--tfs-petrol); }
+.optin-embed { background: var(--tfs-bone-deep); border-radius: 6px; padding: 8px 28px 12px; margin: 40px 0 0; }
+.optin-embed h2 { margin: 24px 0 4px; font-size: clamp(24px, 4.5vw, 30px); }
+.fine { font-size: 14.5px; line-height: 1.6; color: var(--tfs-ink-soft); margin-top: 8px; }
+.signoff { font-family: var(--serif); font-size: 22px; margin-top: 24px; }
+.site-links { margin: 8px 0 0; }
 /* Legal pages (/terms, /privacy). Scoped to .legal so nothing else changes. */
 .legal h1 { margin-top: 8px; }
 .legal .meta { color: var(--tfs-ink-soft); font-size: 15px; margin-bottom: 32px; }
