@@ -181,6 +181,18 @@ h2 {
   .legal .contents ol { columns: 1; }
   .legal .glance { padding: 20px 20px 4px; }
 }
+/* Masterclass page (/masterclass). Scoped to .masterclass-page so nothing else changes. */
+.masterclass-page .lede { margin-bottom: 8px; }
+.masterclass-page .video-frame {
+  margin: 28px 0 8px;
+  background: var(--tfs-ink);
+  border-radius: 6px;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+.masterclass-page .video-frame video { display: block; width: 100%; height: 100%; background: var(--tfs-ink); }
+.masterclass-page .places-to-start h2 { margin-top: 48px; }
+.masterclass-page .placeholder-note { color: var(--tfs-ink-soft); font-style: italic; }
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .letter { padding-top: 28px; }
