@@ -14,12 +14,12 @@
 <header class="masthead"><a class="wordmark" href="/">The Final Say</a></header>
 <main class="letter">
 <h1>Thank you. Your guide is here.</h1>
-<p class="lede">Download it now, or save it for one of the hard days.</p>
+<p class="lede">I'm so glad you reached out. You can read it now, or save it for one of the harder days.</p>
 <!-- PLACEHOLDER: replace href="#guide-pdf" with the guide's PDF address once the restyled PDF is uploaded. -->
 <p class="cta"><a class="button" href="#guide-pdf" id="guide-download">Download the guide (PDF)</a></p>
 <p class="inbox-note">A copy is on its way to your inbox too. If it isn't there in a few minutes, check your spam or promotions folder.</p>
-<p>Pick one practice. Try it for a few minutes. You don't have to do all four, and you don't have to do any of them perfectly.</p>
-<p class="signoff">Sal</p>
+<p>If it helps, start with just one practice and give it a few minutes. You don't need to do all four, and you don't need to do any of them perfectly. Noticing what helps is enough for now.</p>
+<p class="signoff">Warmly,<br/>Sal</p>
 </main>
 <footer class="foot">
 <p class="crisis"><em>If you're in crisis or need urgent support, this isn't the right first step. <a href="https://findahelpline.com">findahelpline.com</a> connects you with a free, confidential helpline in your country.</em></p>
