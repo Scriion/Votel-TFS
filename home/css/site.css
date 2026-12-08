@@ -136,6 +136,24 @@ a.wordmark:hover { color: var(--tfs-petrol); }
 .known-email a { color: var(--tfs-petrol); }
 .signoff { font-family: var(--serif); font-size: 22px; margin-top: 24px; }
 .site-links { margin: 8px 0 0; }
+/* Audit sales page (/capacity-audit). Scoped to .sales-page. */
+.sales-page h1 { margin-top: 8px; }
+.sales-page .hero-cta { margin: 28px 0 0; }
+.sales-page .steps { list-style: none; counter-reset: step; padding: 0; margin: 8px 0; }
+.sales-page .steps li { counter-increment: step; position: relative; padding: 4px 0 14px 44px; }
+.sales-page .steps li::before { content: counter(step); position: absolute; left: 0; top: 2px; width: 28px; height: 28px; border-radius: 50%; background: var(--tfs-petrol-mist); color: var(--tfs-petrol); font-size: 15px; line-height: 28px; text-align: center; }
+.sales-page .about { background: var(--tfs-bone-deep); border-radius: 6px; padding: 8px 28px 12px; margin: 48px 0 0; }
+.sales-page .about h2 { margin-top: 24px; }
+.sales-page .credentials { font-size: 15.5px; color: var(--tfs-ink-soft); }
+.sales-page .faq details { border-top: 1px solid var(--tfs-clay); padding: 14px 0; }
+.sales-page .faq details:last-of-type { border-bottom: 1px solid var(--tfs-clay); }
+.sales-page .faq summary { cursor: pointer; font-family: var(--serif); font-size: 21px; list-style: none; position: relative; padding-right: 32px; }
+.sales-page .faq summary::-webkit-details-marker { display: none; }
+.sales-page .faq summary::after { content: "+"; position: absolute; right: 4px; top: 0; color: var(--tfs-petrol); font-family: var(--sans); }
+.sales-page .faq details[open] summary::after { content: "\2013"; }
+.sales-page .faq details p { margin: 12px 0 4px; }
+.sales-page .closing { margin-top: 56px; }
+@media (max-width: 480px) { .sales-page .about { padding: 4px 20px 8px; } }
 /* Legal pages (/terms, /privacy). Scoped to .legal so nothing else changes. */
 .legal h1 { margin-top: 8px; }
 .legal .meta { color: var(--tfs-ink-soft); font-size: 15px; margin-bottom: 32px; }
