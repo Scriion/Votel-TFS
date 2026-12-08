@@ -27,7 +27,7 @@
 <section class="optin-embed" id="join">
 <h2>Where should I let you know?</h2>
 <div class="vt-embed vt-form-embed" data-vt-embed="form" data-vt-form-id="86oi"><script data-api-url="https://app.votel.ai" data-form-id="86oi" data-transparent="1" data-transparent-form="1" src="https://cdn.votel.ai/form-embed/v1.js?v=9"></script></div>
-<p class="fine">I'll email you when enrolment opens, and now and then before that. You can unsubscribe at any time. See the <a href="/privacy">Privacy Policy</a> for how your details are handled.</p>
+<p class="fine">I'll email you when enrolment opens, and now and then before that. You can unsubscribe at any time.</p>
 </section>
 </main>
 <footer class="foot">
