@@ -24,6 +24,12 @@
 Your browser can't play this video. Please try another browser, or a computer.
 </video>
 </div>
+<!-- COPY: for Sal to approve (the cohort waitlist heading, line and button). -->
+<section class="next-step" id="cohort">
+<h2>When you're ready for the next step</h2>
+<p>On Your Own Terms is my small-group program: twelve weeks, ten live calls with me, and no more than eight women. I'm finalising the founding cohort now, starting in late February 2027.</p>
+<p class="cta"><a class="button" href="https://the-final-say-12070601-64bdbdb1.b-cdn.net/on-your-own-terms" id="cohort-link">Join the waitlist</a></p>
+</section>
 </main>
 <footer class="foot">
 <p class="crisis"><em>If you're in crisis or need urgent support, this isn't the right first step. <a href="https://findahelpline.com">findahelpline.com</a> connects you with a free, confidential helpline in your country.</em></p>
