@@ -191,8 +191,6 @@ h2 {
   aspect-ratio: 16 / 9;
 }
 .masterclass-page .video-frame video { display: block; width: 100%; height: 100%; background: var(--tfs-ink); }
-.masterclass-page .places-to-start h2 { margin-top: 48px; }
-.masterclass-page .placeholder-note { color: var(--tfs-ink-soft); font-style: italic; }
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .letter { padding-top: 28px; }
