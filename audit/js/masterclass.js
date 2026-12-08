@@ -11,17 +11,11 @@
     { event: 'watched', at: 0.75 }
   ];
 
-  var email = '';
-  try { email = (new URLSearchParams(window.location.search).get('email') || '').trim(); } catch (e) { email = ''; }
-
-  // Cohort waitlist button: carry her email across so the waitlist form is pre-filled.
-  var cohortLink = document.getElementById('cohort-link');
-  if (cohortLink && email && email.indexOf('@') > 0) {
-    cohortLink.href = cohortLink.href.split('?')[0] + '?email=' + encodeURIComponent(email);
-  }
-
   var video = document.getElementById('masterclass-video');
   if (!video || ENDPOINT.indexOf('https://') !== 0) return;
+
+  var email = '';
+  try { email = (new URLSearchParams(window.location.search).get('email') || '').trim(); } catch (e) { email = ''; }
   if (!email || email.indexOf('@') < 1) return;
 
   var prefix = 'tfs_mc:' + VIDEO_ID + ':' + email.toLowerCase() + ':';
