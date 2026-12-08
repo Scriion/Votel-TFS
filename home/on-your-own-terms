@@ -34,5 +34,6 @@
 <p class="crisis"><em>If you're in crisis or need urgent support, this isn't the right first step. <a href="https://findahelpline.com">findahelpline.com</a> connects you with a free, confidential helpline in your country.</em></p>
 <p class="site-links"><a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a></p>
 </footer>
+<script defer="" src="/js/waitlist.js"></script>
 </body>
 </html>
