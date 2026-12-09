@@ -162,7 +162,10 @@
 .ed .centrepiece { text-align: center; }
 .ed .centrepiece .inner { max-width: 760px; margin: 0 auto; }
 .ed .centrepiece .big { font-family: var(--serif); font-size: clamp(28px, 3.6vw, 42px); line-height: 1.2; color: var(--tfs-ink); margin: 24px 0; text-wrap: balance; }
-.ed .closing-band .signoff { margin-top: 28px; }
+.ed .closing-band .signoff-lead { margin: 0 auto; max-width: 480px; font-size: 16.5px; color: var(--tfs-ink-soft); }
+.ed .closing-band .cta-row + .signoff-lead { margin-top: 36px; padding-top: 28px; border-top: 1px solid rgba(38, 92, 107, 0.18); }
+.ed .closing-band .signoff { margin: 16px auto 0; font-size: 21px; line-height: 1.35; }
+.ed .sales-page .closing-band .tagline, .ed.sales-page .closing-band .tagline, .ed.about-page .closing-band .tagline { font-size: clamp(30px, 3.8vw, 44px); max-width: 720px; }
 .ed .pillars { list-style: none; padding: 0; margin: 48px 0 0; display: grid; gap: 28px 40px; }
 .ed .pillars li { border-top: 2px solid var(--tfs-petrol); padding-top: 16px; }
 .ed .pillars .label { display: block; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tfs-petrol); margin-bottom: 8px; }
