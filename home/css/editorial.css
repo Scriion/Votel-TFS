@@ -152,3 +152,16 @@
 .ed .quote-only .quote-card .by { font-size: 15px; }
 .ed .meet-grid.solo { grid-template-columns: 1fr; }
 .ed .meet-grid.solo > div { max-width: 760px; }
+
+/* Inner pages (About, sales page, guide, waitlist) */
+.ed .section { padding: 64px 0; }
+.ed .rule { border-top: 1px solid rgba(150, 128, 106, 0.35); }
+.ed .split > div > p:last-child { margin-bottom: 0; }
+.ed .credentials { font-size: 15px; color: var(--tfs-ink-soft); border-top: 1px solid var(--tfs-clay); padding-top: 14px; margin-top: 24px; }
+.ed .centrepiece { text-align: center; }
+.ed .centrepiece .inner { max-width: 760px; margin: 0 auto; }
+.ed .centrepiece .big { font-family: var(--serif); font-size: clamp(28px, 3.6vw, 42px); line-height: 1.2; color: var(--tfs-ink); margin: 24px 0; text-wrap: balance; }
+.ed .closing-band .signoff { margin-top: 28px; }
+@media (min-width: 1024px) {
+  .ed .section { padding: 96px 0; }
+}
