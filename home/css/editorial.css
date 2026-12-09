@@ -176,6 +176,12 @@
 .ed .section-head p { margin: 0; color: var(--tfs-ink-soft); }
 .ed .pillars p { margin: 0; }
 .ed .faq-list details:first-of-type { border-top: 1px solid var(--tfs-clay); }
+.ed .mid-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 44px; }
+.ed .mid-cta p { margin: 0; }
+.ed .cta-note { font-size: 15px; color: var(--tfs-ink-soft); }
+@media (min-width: 760px) and (max-width: 1023px) {
+  .ed .cards.three .card:last-child { grid-column: 1 / -1; }
+}
 @media (min-width: 1024px) {
   .ed .cards.three { grid-template-columns: repeat(3, 1fr); }
 }
