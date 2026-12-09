@@ -110,6 +110,7 @@
   .ed .moments { grid-template-columns: 1fr 1fr; gap: 18px 32px; }
   .ed .split { grid-template-columns: 0.9fr 1.1fr; align-items: start; }
   .ed .feature-photo .quote-card { position: absolute; left: 24px; bottom: 24px; }
+  .ed .feature-photo .ph::after { inset: 14px 16px auto auto; max-width: 46%; text-align: right; }
   .ed .cards { grid-template-columns: 1fr 1fr; }
   .ed .meet-grid { grid-template-columns: 0.85fr 1.15fr; }
   .ed .videos-head { grid-template-columns: 1fr 1fr; }
@@ -138,5 +139,7 @@
   .ed .ph-tall { aspect-ratio: 4 / 4.4; }
   .ed .feature-photo .quote-card { margin-top: 14px; max-width: none; padding: 18px 0 0; background: none; box-shadow: none; }
   .ed .band, .ed .start, .ed .videos { padding: 56px 0; }
+  .ed .video-row { grid-auto-flow: column; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+  .ed .video-row a { scroll-snap-align: start; }
   .ed .card-body { padding: 20px 22px 24px; }
 }
