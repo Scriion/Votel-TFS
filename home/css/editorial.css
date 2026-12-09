@@ -205,6 +205,19 @@
 /* Slim footer for mid-step pages */
 .ed .site-foot.slim .foot-legal { border-top: 0; margin-top: 0; padding-top: 0; }
 .ed .site-foot.slim .foot-legal a { color: inherit; }
+/* Layout previews for the inner pages (photo spots only, never on live pages) */
+.ed .ph-square { aspect-ratio: 1 / 1; }
+.ed .ph-block { margin-top: 40px; }
+.ed .split .ph { margin-top: 28px; }
+.ed .signup-aside { display: grid; gap: 24px; align-content: start; }
+.ed .signup-aside .ph-square { max-width: 220px; }
+.ed .form-ph { border: 1px dashed var(--tfs-clay); border-radius: 4px; padding: 22px; background: var(--tfs-bone); color: var(--tfs-ink-soft); font-size: 14px; min-height: 180px; }
+.ed .form-ph::before { content: attr(data-label); }
+.ed .preview-note { background: var(--tfs-petrol-mist); color: var(--tfs-petrol); font-size: 14px; text-align: center; padding: 10px 24px; margin: 0; }
+@media (min-width: 1024px) {
+  .ed .signup-grid .signup-aside { position: sticky; top: 24px; }
+  .ed .signup-grid .signup-aside .optin-embed { position: static; }
+}
 /* Terms and Privacy: new menu and footer, legal text and contents menu unchanged */
 .ed.legal-page .letter.legal { max-width: 1160px; padding-top: 24px; }
 .ed.legal-page .letter.legal h1 { font-size: clamp(36px, 4.6vw, 52px); line-height: 1.1; }
