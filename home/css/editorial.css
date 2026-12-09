@@ -169,6 +169,16 @@
 @media (min-width: 760px) {
   .ed .pillars { grid-template-columns: repeat(3, 1fr); }
 }
+.ed .band .card { background: var(--tfs-bone); }
+.ed .card h3 + p { margin-top: 0; }
+.ed .section-head { max-width: 760px; margin-bottom: 32px; }
+.ed .section-head h2 { margin-bottom: 10px; }
+.ed .section-head p { margin: 0; color: var(--tfs-ink-soft); }
+.ed .pillars p { margin: 0; }
+.ed .faq-list details:first-of-type { border-top: 1px solid var(--tfs-clay); }
+@media (min-width: 1024px) {
+  .ed .cards.three { grid-template-columns: repeat(3, 1fr); }
+}
 @media (min-width: 1024px) {
   .ed .section { padding: 96px 0; }
 }
