@@ -202,6 +202,14 @@
 /* Slim footer for mid-step pages */
 .ed .site-foot.slim .foot-legal { border-top: 0; margin-top: 0; padding-top: 0; }
 .ed .site-foot.slim .foot-legal a { color: inherit; }
+/* Terms and Privacy: new menu and footer, legal text and contents menu unchanged */
+.ed.legal-page .letter.legal { max-width: 1160px; padding-top: 24px; }
+.ed.legal-page .letter.legal h1 { font-size: clamp(36px, 4.6vw, 52px); line-height: 1.1; }
+.ed.legal-page .legal-layout { max-width: 720px; }
+.ed.legal-page .site-foot { margin-top: 48px; }
+@media (min-width: 1100px) {
+  .ed.legal-page .legal-layout { max-width: none; }
+}
 @media (min-width: 760px) and (max-width: 1023px) {
   .ed .cards.three .card:last-child { grid-column: 1 / -1; }
 }
