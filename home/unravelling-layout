@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Guide page layout preview | The Final Say</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;display=swap" media="print" onload="this.media='all'" rel="stylesheet"/><noscript data-vt-font="1"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&amp;display=swap" rel="stylesheet"/></noscript>
+<link href="/css/site.css" rel="stylesheet"/>
+<link href="/css/editorial.css" rel="stylesheet"/>
+<meta content="R3VpZGUgcGFnZSBsYXlvdXQgcHJldmlldyB8IFRoZSBGaW5hbCBTYXk=" data-vt-baked-hash="2d69ba88e373ebe5" data-vt-seo="1" name="vt-own-title"/><link data-vt-seo="1" href="https://the-final-say-12070601-64bdbdb1.b-cdn.net/unravelling-layout" rel="canonical"/><meta content="noindex,nofollow" data-vt-seo="1" name="robots"/><meta content="Guide page layout preview | The Final Say" data-vt-seo="1" property="og:title"/><meta content="article" data-vt-seo="1" property="og:type"/><meta content="https://the-final-say-12070601-64bdbdb1.b-cdn.net/unravelling-layout" data-vt-seo="1" property="og:url"/><meta content="The Final Say" data-vt-seo="1" property="og:site_name"/><meta content="en_US" data-vt-seo="1" property="og:locale"/><meta content="summary" data-vt-seo="1" name="twitter:card"/><meta content="Guide page layout preview | The Final Say" data-vt-seo="1" name="twitter:title"/><!--vt:code:funnel:site:head--><script async="" data-stid="157bd1fc-1975-455f-8ad2-b45bd5a57f2e" data-vt-funnel-code="site" src="https://app.votel.ai/embeds/visitor-id.js"></script><!--/vt:code:funnel:site:head--></head>
+<body class="ed optin-page">
+<!-- LAYOUT PREVIEW (9 Dec 2026): /unravelling with its image spot. The real sign-up form is NOT embedded here (so no test sign-ups land in Votel); a labelled box stands in for it. Noindex. -->
+<header class="masthead has-nav"><a class="wordmark" href="/">The Final Say</a><nav aria-label="Main" class="site-nav"><a href="/capacity-audit">The audit</a><a href="/about">About</a><a aria-current="page" class="nav-cta" href="/unravelling">Free guide</a></nav></header>
+<main>
+<section class="signup">
+<div class="wrap signup-grid">
+<div>
+<p class="card-kicker">A free guide from Sal</p>
+<h1>For the Days You're Unravelling</h1>
+<p class="lede">A short guide to four practices for the days when holding it together feels like an impossible task.</p>
+<p class="jump"><a class="button" href="#get-the-guide">Get the free guide</a></p>
+<p>On the hard days, a few things often seem to happen at once. I've put together a small, practical tool for each of them, so you have something to reach for in the moment:</p>
+<ul class="practice-list">
+<li><strong>Your body braces before anything has happened.</strong> Your heart pounds and your stomach knots, for no reason you can point to. Muscle relaxation is for this.</li>
+<li><strong>Anxiety arrives, and every part of you wants to get away from it.</strong> Dropping anchor is for the first minute.</li>
+<li><strong>You snap, and then the harsh inner voice moves in.</strong> Repair first, then kindness, is for the aftermath.</li>
+<li><strong>The asks keep coming, and no feels impossible to say.</strong> Scripts for the line between work and home, and for home itself.</li>
+</ul>
+</div>
+<div class="signup-aside">
+<div aria-label="Image (to come)" class="ph ph-land" data-label="G1. The guide's cover on a phone or tablet, made from the restyled PDF. On a warm surface, natural light. 3:2." role="img"></div>
+<section class="optin-embed" id="get-the-guide">
+<h2>Where should I send it?</h2>
+<div class="form-ph" data-label="The sign-up form (first name, email, Send me the guide) sits here on the live page."></div>
+<p class="fine">You'll get the guide straight away, then a few short emails from me over the next couple of weeks. You can unsubscribe at any time.</p>
+</section>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-foot">
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a class="wordmark" href="/">The Final Say</a><p>Sitting on this side of the couch, informed by researched evidence and practice-based evidence alike.</p></div>
+<div class="foot-col"><h4>Start here</h4><ul><li><a href="/unravelling">Free guide</a></li><li><a href="/capacity-audit">The Capacity Audit</a></li></ul></div>
+<div class="foot-col"><h4>About</h4><ul><li><a href="/about">Sal's story</a></li><li><a href="https://www.youtube.com/@FromBothSidesOfTheCouch">Both Sides of the Couch</a></li></ul></div>
+<div class="foot-col"><h4>The fine print</h4><ul><li><a href="/terms">Terms of Service</a></li><li><a href="/privacy">Privacy Policy</a></li></ul></div>
+</div>
+<div class="foot-legal">
+<p class="crisis"><em>If you're in crisis or need urgent support, this isn't the right first step. <a href="https://findahelpline.com">findahelpline.com</a> connects you with a free, confidential helpline in your country.</em></p>
+<p>The Final Say is a trading name of Mastery &amp; Grace Pty Ltd.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
