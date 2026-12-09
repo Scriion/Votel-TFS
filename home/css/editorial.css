@@ -144,9 +144,11 @@
   .ed .card-body { padding: 20px 22px 24px; }
 }
 /* Live pages before photography: the same sections without photo boxes */
-.ed .hero-grid.solo { grid-template-columns: 1fr; max-width: 820px; }
+.ed .hero-grid.solo { grid-template-columns: 1fr; }
+.ed .hero-grid.solo > div { max-width: 820px; }
 .ed .quote-only { padding: 8px 0 0; }
 .ed .quote-only .quote-card { position: static; max-width: 760px; margin: 0 auto; padding: 0; background: none; box-shadow: none; text-align: center; }
 .ed .quote-only .quote-card p { font-size: clamp(24px, 3vw, 32px); }
 .ed .quote-only .quote-card .by { font-size: 15px; }
-.ed .meet-grid.solo { grid-template-columns: 1fr; max-width: 760px; }
+.ed .meet-grid.solo { grid-template-columns: 1fr; }
+.ed .meet-grid.solo > div { max-width: 760px; }
