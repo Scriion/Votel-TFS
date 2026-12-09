@@ -34,7 +34,7 @@
 <figure class="photo ph-square" data-label="S1, square crop. A small, warm portrait so she sees who she'd be working with. File: /img/s1-portrait.jpg (same file as the home page)"><img alt="Sal" src="/img/s1-portrait.jpg"/></figure>
 <section class="optin-embed" id="join">
 <h2>Where should I let you know?</h2>
-<div class="vt-embed vt-form-embed" data-vt-embed="form" data-vt-form-id="86oi"><script data-api-url="https://app.votel.ai" data-form-id="86oi" data-transparent="1" data-transparent-form="1" src="https://cdn.votel.ai/form-embed/v1.js?v=9" data-api-url="https://app.votel.ai"></script></div>
+<div class="vt-embed vt-form-embed" data-vt-embed="form" data-vt-form-id="86oi"><script data-api-url="https://app.votel.ai" data-form-id="86oi" data-transparent="1" data-transparent-form="1" src="https://cdn.votel.ai/form-embed/v1.js?v=9"></script></div>
 <p class="fine">I'll email you when enrolment opens, and now and then before that. You can unsubscribe at any time.</p>
 </section>
 </div>
@@ -46,7 +46,7 @@
 <div class="foot-legal">
 <p class="crisis"><em>If you're in crisis or need urgent support, this isn't the right first step. <a href="https://findahelpline.com">findahelpline.com</a> connects you with a free, confidential helpline in your country.</em></p>
 <p><a href="/terms">Terms of Service</a> · <a href="/privacy">Privacy Policy</a></p>
-<p>The Final Say is a trading name of Mastery &amp; Grace Pty Ltd.</p>
+<p>The Final Say is part of Mastery &amp; Grace.<br/>© 2026 Mastery and Grace Pty Ltd</p>
 </div>
 </div>
 </footer>
