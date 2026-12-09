@@ -2,15 +2,24 @@
    Each spot is <figure class="photo ph-..."><img src="/img/..."></figure> inside a container
    marked data-photo-solo="<class>". Until a photo file exists, its figure stays hidden and the
    container keeps <class> (its no-photo layout). When the file loads, the figure shows and the
-   class is removed. Add ?photos=preview to the address to see missing spots as labelled boxes. */
+   class is removed.
+   Preview mode: open any page with ?photos=preview to see missing spots as labelled boxes. It stays
+   on for that browser tab while clicking around the site; ?photos=off (or the tag) turns it off.
+   Visitors never see it unless they use the address. */
 (function () {
-  var preview = /[?&]photos=preview\b/.test(window.location.search);
+  var KEY = 'tfs_photo_preview';
+  var q = window.location.search;
+  var preview = false;
+  try {
+    if (/[?&]photos=preview\b/.test(q)) { sessionStorage.setItem(KEY, '1'); }
+    if (/[?&]photos=off\b/.test(q)) { sessionStorage.removeItem(KEY); }
+    preview = sessionStorage.getItem(KEY) === '1';
+  } catch (e) { preview = /[?&]photos=preview\b/.test(q); }
+
   function update(grid) {
-    if (!grid) return;
     var cls = grid.getAttribute('data-photo-solo');
     if (!cls) return;
-    var shown = grid.querySelector('.photo.is-loaded');
-    if (shown) { grid.classList.remove(cls); } else { grid.classList.add(cls); }
+    if (grid.querySelector('.photo.is-loaded')) { grid.classList.remove(cls); } else { grid.classList.add(cls); }
   }
   function settle(img) {
     var fig = img.closest('.photo');
@@ -36,5 +45,13 @@
         img.addEventListener('error', function () { settle(img); });
       }
     })(imgs[i]);
+  }
+
+  if (preview) {
+    var tag = document.createElement('a');
+    tag.className = 'photo-preview-tag';
+    tag.href = window.location.pathname + '?photos=off';
+    tag.textContent = 'Photo spots shown · Turn off';
+    document.body.appendChild(tag);
   }
 })();
