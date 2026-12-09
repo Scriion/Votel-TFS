@@ -218,6 +218,14 @@
   .ed .signup-grid .signup-aside { position: sticky; top: 24px; }
   .ed .signup-grid .signup-aside .optin-embed { position: static; }
 }
+/* Live photo spots (see /js/photos.js): hidden until the file exists */
+.ed .photo { display: none; margin: 0; position: relative; border-radius: 4px; overflow: hidden; background: var(--tfs-bone-deep); }
+.ed .photo.is-loaded { display: block; }
+.ed .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.ed .card .photo { border-radius: 0; }
+.ed .split .photo { margin-top: 28px; }
+.ed .video-row.is-empty { display: none; }
+.ed .video-row .photo { border-radius: 4px; }
 /* Terms and Privacy: new menu and footer, legal text and contents menu unchanged */
 .ed.legal-page .letter.legal { max-width: 1160px; padding-top: 24px; }
 .ed.legal-page .letter.legal h1 { font-size: clamp(36px, 4.6vw, 52px); line-height: 1.1; }
