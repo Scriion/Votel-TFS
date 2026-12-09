@@ -12,7 +12,7 @@
 <link href="/css/editorial.css" rel="stylesheet"/>
 <meta content="" data-vt-baked-hash="973e55ce9a833083" data-vt-seo="1" name="vt-own-title"/><meta content="A free short guide from Sal: four small practices for the days when holding it together stops working." data-vt-seo="1" name="description"/><meta content="" data-vt-baked-hash="98278496335192fd" data-vt-seo="1" name="vt-own-description"/><link data-vt-seo="1" href="https://the-final-say-12070601-64bdbdb1.b-cdn.net/unravelling" rel="canonical"/><meta content="noindex,nofollow" data-vt-seo="1" name="robots"/><meta content="For the Days You're Unravelling | The Final Say" data-vt-seo="1" property="og:title"/><meta content="A free short guide from Sal: four small practices for the days when holding it together stops working." data-vt-seo="1" property="og:description"/><meta content="article" data-vt-seo="1" property="og:type"/><meta content="https://the-final-say-12070601-64bdbdb1.b-cdn.net/unravelling" data-vt-seo="1" property="og:url"/><meta content="The Final Say" data-vt-seo="1" property="og:site_name"/><meta content="en_US" data-vt-seo="1" property="og:locale"/><meta content="summary" data-vt-seo="1" name="twitter:card"/><meta content="For the Days You're Unravelling | The Final Say" data-vt-seo="1" name="twitter:title"/><meta content="A free short guide from Sal: four small practices for the days when holding it together stops working." data-vt-seo="1" name="twitter:description"/><!--vt:code:funnel:site:head--><script async="" data-stid="157bd1fc-1975-455f-8ad2-b45bd5a57f2e" data-vt-funnel-code="site" src="https://app.votel.ai/embeds/visitor-id.js"></script><!--/vt:code:funnel:site:head--></head>
 <body class="ed optin-page">
-<!-- Editorial layout 9 Dec 2026. Form ytSk embed unchanged. -->
+<!-- Editorial layout 9 Dec 2026. Form ytSk embed unchanged. Photo-ready (/js/photos.js): the guide cover appears once /img/g1-guide.jpg is uploaded; ?photos=preview shows the spot. -->
 <header class="masthead has-nav"><a class="wordmark" href="/">The Final Say</a><nav aria-label="Main" class="site-nav"><a href="/capacity-audit">The audit</a><a href="/about">About</a><a aria-current="page" class="nav-cta" href="/unravelling">Free guide</a></nav></header>
 <main>
 <section class="signup">
@@ -30,11 +30,14 @@
 <li><strong>The asks keep coming, and no feels impossible to say.</strong> Scripts for the line between work and home, and for home itself.</li>
 </ul>
 </div>
+<div class="signup-aside">
+<figure class="photo ph-land" data-label="G1. The guide's cover on a phone or tablet, made from the restyled PDF. 3:2. File: /img/g1-guide.jpg"><img alt="The guide For the Days You're Unravelling on a tablet" src="/img/g1-guide.jpg"/></figure>
 <section class="optin-embed" id="get-the-guide">
 <h2>Where should I send it?</h2>
-<div class="vt-embed vt-form-embed" data-vt-embed="form" data-vt-form-id="ytSk"><script data-api-url="https://app.votel.ai" data-form-id="ytSk" data-transparent="1" data-transparent-form="1" src="https://cdn.votel.ai/form-embed/v1.js?v=9"></script></div>
+<div class="vt-embed vt-form-embed" data-vt-embed="form" data-vt-form-id="ytSk"><script data-api-url="https://app.votel.ai" data-form-id="ytSk" data-transparent="1" data-transparent-form="1" src="https://cdn.votel.ai/form-embed/v1.js?v=9" data-api-url="https://app.votel.ai"></script></div>
 <p class="fine">You'll get the guide straight away, then a few short emails from me over the next couple of weeks. You can unsubscribe at any time.</p>
 </section>
+</div>
 </div>
 </section>
 </main>
@@ -52,5 +55,6 @@
 </div>
 </div>
 </footer>
+<script defer="" src="/js/photos.js"></script>
 </body>
 </html>

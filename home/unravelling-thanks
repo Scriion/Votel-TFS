@@ -12,11 +12,12 @@
 <link href="/css/editorial.css" rel="stylesheet"/>
 <meta content="" data-vt-baked-hash="fafd75324dd399b8" data-vt-seo="1" name="vt-own-title"/><link data-vt-seo="1" href="https://the-final-say-12070601-64bdbdb1.b-cdn.net/unravelling-thanks" rel="canonical"/><meta content="noindex,nofollow" data-vt-seo="1" name="robots"/><meta content="Your guide | The Final Say" data-vt-seo="1" property="og:title"/><meta content="article" data-vt-seo="1" property="og:type"/><meta content="https://the-final-say-12070601-64bdbdb1.b-cdn.net/unravelling-thanks" data-vt-seo="1" property="og:url"/><meta content="The Final Say" data-vt-seo="1" property="og:site_name"/><meta content="en_US" data-vt-seo="1" property="og:locale"/><meta content="summary" data-vt-seo="1" name="twitter:card"/><meta content="Your guide | The Final Say" data-vt-seo="1" name="twitter:title"/><!--vt:code:funnel:site:head--><script async="" data-stid="157bd1fc-1975-455f-8ad2-b45bd5a57f2e" data-vt-funnel-code="site" src="https://app.votel.ai/embeds/visitor-id.js"></script><!--/vt:code:funnel:site:head--></head>
 <body class="ed optin-page">
-<!-- Editorial layout 9 Dec 2026. No menu on purpose (she's mid-step). -->
+<!-- Editorial layout 9 Dec 2026. No menu on purpose (she's mid-step). Photo-ready (/js/photos.js): the guide cover appears once /img/g1-guide-tall.jpg is uploaded. -->
 <header class="masthead"><a class="wordmark" href="/">The Final Say</a></header>
 <main>
 <section class="thanks">
-<div class="wrap"><div class="inner">
+<div class="wrap hero-grid solo" data-photo-solo="solo">
+<div class="inner">
 <h1>Thank you. Your guide is here.</h1>
 <p class="lede">I'm so glad you reached out. You can read it now, or save it for one of the harder days.</p>
 <!-- PLACEHOLDER: replace href="#guide-pdf" with the guide's PDF address once the restyled PDF is uploaded. -->
@@ -24,7 +25,9 @@
 <p class="inbox-note">A copy is on its way to your inbox too. If it isn't there in a few minutes, check your spam or promotions folder.</p>
 <p>If it helps, start with just one practice and give it a few minutes. You don't need to do all four, and you don't need to do any of them perfectly. Noticing what helps is enough for now.</p>
 <p class="signoff">Warmly,<br/>Sal</p>
-</div></div>
+</div>
+<figure class="photo ph-tall" data-label="G1. The guide's cover, upright crop. 3:4. File: /img/g1-guide-tall.jpg"><img alt="The guide For the Days You're Unravelling" src="/img/g1-guide-tall.jpg"/></figure>
+</div>
 </section>
 </main>
 <footer class="site-foot slim">
@@ -36,5 +39,6 @@
 </div>
 </div>
 </footer>
+<script defer="" src="/js/photos.js"></script>
 </body>
 </html>
