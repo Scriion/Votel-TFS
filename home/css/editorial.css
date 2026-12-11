@@ -164,6 +164,13 @@
 .ed .section { padding: 64px 0; }
 .ed .rule { border-top: 1px solid rgba(150, 128, 106, 0.35); }
 .ed .mist { background: var(--tfs-petrol-mist); }
+/* Long sections broken up (About "How I work", Sal 11 Dec): small labels, a stand-alone line, a soft note box; left column stays in view on wider screens. */
+.ed .sub-label { margin-top: 36px; }
+.ed .split > div > .sub-label:first-child { margin-top: 0; }
+.ed .standalone { font-family: var(--serif); font-size: clamp(24px, 2.6vw, 30px); line-height: 1.25; color: var(--tfs-ink); margin: 20px 0 28px; }
+.ed .note-box { background: var(--tfs-bone); border-radius: 6px; padding: 18px 22px; margin-top: 28px; }
+.ed .note-box p { margin: 0; font-weight: 400; font-size: 16px; }
+@media (min-width: 760px) { .ed .keep-in-view > div:first-child { position: sticky; top: 32px; } }
 .ed .split > div > p:last-child { margin-bottom: 0; }
 .ed .credentials { font-size: 15px; color: var(--tfs-ink-soft); border-top: 1px solid var(--tfs-clay); padding-top: 14px; margin-top: 24px; }
 .ed .centrepiece { text-align: center; }
