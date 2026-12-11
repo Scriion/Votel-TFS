@@ -169,6 +169,9 @@
 .ed .split > div > .sub-label:first-child { margin-top: 0; }
 .ed .standalone { font-family: var(--serif); font-size: clamp(24px, 2.6vw, 30px); line-height: 1.25; color: var(--tfs-ink); margin: 20px 0 28px; }
 .ed .standalone.feature-line { font-style: italic; font-size: clamp(30px, 3.6vw, 42px); line-height: 1.15; margin: 32px 0 40px; text-wrap: balance; }
+.ed .today-panel { background: var(--tfs-petrol-mist); border-radius: 6px; padding: 26px 28px 10px; margin-top: 36px; }
+.ed .today-panel .sub-label { margin-top: 0; }
+.ed .standalone.closing-line { font-size: clamp(22px, 2.2vw, 26px); margin: 8px 0 16px; }
 .ed .note-box { background: var(--tfs-bone); border-radius: 6px; padding: 18px 22px; margin-top: 28px; }
 .ed .note-box p { margin: 0; font-weight: 400; font-size: 16px; }
 @media (min-width: 760px) { .ed .keep-in-view > div:first-child { position: sticky; top: 32px; } }
