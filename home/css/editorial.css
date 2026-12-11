@@ -13,6 +13,11 @@
 .ed .lede { font-size: clamp(18px, 2vw, 21px); line-height: 1.6; }
 .ed .button { padding: 15px 30px; }
 .ed .text-link { font-weight: 500; }
+/* Body copy: DM Sans Light 300 in a soft brown-grey (Sal, 11 Dec 2026). Navigation, buttons, links and labels stay medium; small print stays regular so it reads on phones. */
+.ed p, .ed li, .ed dd { color: #4A4340; }
+.ed strong { font-weight: 500; }
+.ed .site-nav a, .ed .card-kicker, .ed .pillars .label, .ed .button { font-weight: 500; }
+.ed .credentials, .ed .cta-note, .ed .foot-legal p, .ed .foot-brand p, .ed .foot-col a { font-weight: 400; }
 
 /* Menu call to action (preview only for now) */
 .ed .site-nav { align-items: center; }
