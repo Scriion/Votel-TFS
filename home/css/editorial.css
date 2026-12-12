@@ -248,6 +248,7 @@
 .ed .photo.ph-block { margin-top: 40px; }
 .ed .photo img[src="/img/s3-candid.jpg"] { object-position: 50% 0%; }
 .ed .today-panel .photo { margin: 8px 0 22px; }
+.ed .ph-portrait { aspect-ratio: 2 / 3; }
 .ed .video-row.is-empty { display: none; }
 .ed .video-row .photo { border-radius: 4px; }
 .photo-preview-tag { position: fixed; left: 16px; bottom: 16px; z-index: 50; background: var(--tfs-petrol); color: var(--tfs-on-petrol); font-family: var(--sans); font-size: 13.5px; padding: 8px 14px; border-radius: 999px; text-decoration: none; box-shadow: 0 2px 8px rgba(42, 38, 34, 0.18); }
